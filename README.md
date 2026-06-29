@@ -34,7 +34,17 @@
 
 ## 📦 安装
 
-### 方式一：Antigravity / Gemini CLI（推荐）
+### 方式一：一键自动安装（极简推荐）
+
+直接复制以下指令发送给你的 AI 助手，它会自动读取说明并帮你在合适的位置克隆并安装此 Skill：
+```
+请读取下面这个仓库的 README，并帮我自动安装这个 skill：
+https://github.com/luxiaogen/paper-reviewer-skill.git
+```
+
+---
+
+### 方式二：Antigravity / Gemini CLI
 
 ```bash
 # 全局安装（所有项目可用）
@@ -44,7 +54,7 @@ git clone https://github.com/luxiaogen/paper-reviewer-skill.git ~/.gemini/config
 git clone https://github.com/luxiaogen/paper-reviewer-skill.git .agents/skills/paper-reviewer
 ```
 
-### 方式二：Claude Code
+### 方式三：Claude Code
 
 ```bash
 # 全局安装
@@ -54,7 +64,7 @@ git clone https://github.com/luxiaogen/paper-reviewer-skill.git ~/.claude/skills
 git clone https://github.com/luxiaogen/paper-reviewer-skill.git .claude/skills/paper-reviewer
 ```
 
-### 方式三：Codex / OpenCode
+### 方式四：Codex / OpenCode
 
 ```bash
 # Codex 全局
@@ -64,7 +74,7 @@ git clone https://github.com/luxiaogen/paper-reviewer-skill.git ~/.agents/skills
 git clone https://github.com/luxiaogen/paper-reviewer-skill.git ~/.config/opencode/skills/paper-reviewer
 ```
 
-### 方式四：手动安装
+### 方式五：手动安装
 
 1. 下载本仓库的 ZIP 文件
 2. 解压到你的 AI Agent 的 skills 目录下
